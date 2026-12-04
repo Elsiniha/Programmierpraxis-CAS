@@ -1,0 +1,4 @@
+{
+    "C_Cpp.default.compilerPath": "C:\\WinAVR\\bin\\avr-gcc.exe",
+    "C_Cpp.clang_format_style": "{ BasedOnStyle: LLVM, BreakBeforeBraces: Attach, IndentWidth: 4, TabWidth: 4, UseTab: Never }"
+}
