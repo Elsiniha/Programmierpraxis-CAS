@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "AVR",
+            "includePath": [
+                "${workspaceFolder}/includes",
+                "${workspaceFolder}/ext_includes",
+                "C:\\WinAVR\\avr\\include"
+            ],
+            "defines": [],
+            "compilerPath": "C:\\WinAVR\\bin\\avr-gcc.exe",
+            "cStandard": "gnu99",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerArgs": [
+                "-mmcu=at90usb1287"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/includes",
+                    "${workspaceFolder}/ext_includes",
+                    "C:\\WinAVR\\avr\\include"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
